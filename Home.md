@@ -108,9 +108,9 @@ See: GUISliderManager
 
 Sets some required DefaultProperties for our system, but you will likely want to just set them in your own GameInfo class.
 
-    bUseClassicHUD must be True for this system to work.
-    HUDType must be set to a HUD class that derives from GUICompatibleHUD.
-    PlayerControllerClass must be set to a PlayerController class that extends GUICompatiblePlayerController.
+- bUseClassicHUD must be True for this system to work.
+- HUDType must be set to a HUD class that derives from GUICompatibleHUD.
+- PlayerControllerClass must be set to a PlayerController class that extends GUICompatiblePlayerController.
 
 ## GUICompatibleHUD
 
